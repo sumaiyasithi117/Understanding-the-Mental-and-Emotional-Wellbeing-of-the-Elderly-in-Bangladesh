@@ -69,16 +69,26 @@ The research investigates whether demographic, household, and intergenerational 
 
 ## 📊 Dataset Overview
 
+This study is based on an **original, self-collected survey dataset** gathered from 3,289 community-dwelling adults aged 60 and above in Bangladesh.
+
+The data were collected directly by the research team using Google Forms and printed questionnaires. The bilingual questionnaire consisted of 11 closed-response items covering demographic, household, social, and psychosocial factors.
+
 | Attribute | Description |
 |---|---|
+| Dataset Type | Original, Self-Collected Survey Data |
 | Total Responses | 3,289 |
 | Target Population | Adults aged 60 and above |
-| Data Collection | Google Forms and printed questionnaires |
-| Questionnaire | 11 bilingual closed-response items |
-| Predictors | 8 selected variables |
+| Data Collection | Google Forms and Printed Questionnaires |
+| Questionnaire | 11 Bilingual Closed-Response Items |
+| Predictors | 8 Selected Variables |
 | Outcome | Geriatric Psychosocial Distress Score (GPDS) |
 | High-Risk Prevalence | 54.33% |
 
+### Dataset Availability
+
+The dataset collected by the research team is included in this repository to support research transparency and reproducibility.
+
+**Note:** The dataset represents a convenience/network-based sample and should not be interpreted as nationally representative data.
 ---
 
 ## ⚙️ Methodology
